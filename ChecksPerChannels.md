@@ -9,8 +9,7 @@ Depending on the release channels, a release can have different kind of checks t
 - Check the product-details version
 - Check the release notes publication
 - Check the download links
-
-- No security advisories for Nightly
+- *No security advisories for Nightly*
 
 ## Beta
 
@@ -19,8 +18,7 @@ Depending on the release channels, a release can have different kind of checks t
 - Check the release notes publication
 - Check the download links
 - Check the balrog update
-
-- No security advisories for Beta
+- *No security advisories for Beta*
 
 ## Release
 
