@@ -21,20 +21,20 @@ Create a a new minor version if there were no API changes since the last release
 
 ## Update `CHANGELOG.rst`
 
-Explain that you are creating a new tasks and the related new endpoints.
+Explain that you are creating a new task and the related new endpoints.
 
 ## Update `pollbot/api.yaml`
 
-Add the new endpoints and describe their response format
+Add the new endpoints and describe their response format.
 
 ## Create your task in `pollbot/tasks/`
 
 - If it is a new service create a new file named as the service (i.e `buildhub.py`)
-- For a service already having tasks, you can add it in the existing file
+- For a service that already has tasks, you can add it in the existing file
 
 ## Make sure a heartbeat exists for this endpoint
 
-I case of a new service, figure out an heartbeat url to tell PollBot if the service is available.
+If it's a new service, figure out a heartbeat url to tell PollBot if the service is available.
 It should be a very simple endpoint because it will be called every 5 minutes.
 
 For example:
@@ -47,7 +47,7 @@ from pollbot.tasks import heartbeat_factory
 heartbeat = heartbeat_factory('https://buildhub.stage.mozaws.net/v1/__heartbeat__')```
 ```
 
-You will then need to register the hearbeat in the pollbot heartbeat view: `pollbot/views/utilities.py`
+You will then need to register the heartbeat in the pollbot heartbeat view: `pollbot/views/utilities.py`
 And to update the heartbeat tests.
 
 ## Create the view in `pollbot/views/release.py`
